@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "${HOST_PORT}:${PORT}"
+    environment:
+        PORT: ${PORT}
+        GREETING: ${GREETING}
+        STORAGE: ${STORAGE}
+        DATA_FILE: ${DATA_FILE}
+    volumes:
+      - cnt-data:/data
+
+volumes:
+  cnt-data:
+

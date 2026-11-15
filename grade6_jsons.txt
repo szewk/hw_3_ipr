@@ -1,0 +1,4 @@
+first run
+{"greeting": "YOOOO, Docker!", "count": 1, "hostname": "6fd2311ad38b", "storage": "sqlite"}{"greeting": "YOOOO, Docker!", "count": 2, "hostname": "6fd2311ad38b", "storage": "sqlite"}{"status": "ready", "storage": "sqlite"}
+second run
+{"greeting": "YOOOO, Docker!", "count": 2, "hostname": "4c9b9124c95b", "storage": "sqlite"}{"greeting": "YOOOO, Docker!", "count": 3, "hostname": "4c9b9124c95b", "storage": "sqlite"}{"status": "ready", "storage": "sqlite"}

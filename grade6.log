@@ -1,0 +1,11 @@
+app-1  | 2026-11-15 17:17:06,270 listening port=8000 storage=sqlite
+app-1  | 2026-11-15 17:18:55,465 http 172.18.0.1 "GET / HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:18:55,564 http 172.18.0.1 "POST /increment HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:18:55,584 http 172.18.0.1 "GET /readyz HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:19:21,516 http 172.18.0.1 "GET / HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:19:21,619 http 172.18.0.1 "POST /increment HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:19:21,640 http 172.18.0.1 "GET /readyz HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:22:37,703 listening port=8000 storage=sqlite
+app-1  | 2026-11-15 17:23:10,637 http 172.18.0.1 "GET / HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:23:10,740 http 172.18.0.1 "POST /increment HTTP/1.1" 200 -
+app-1  | 2026-11-15 17:23:10,764 http 172.18.0.1 "GET /readyz HTTP/1.1" 200 -

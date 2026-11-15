@@ -1,0 +1,4 @@
+2026-11-15 13:45:19,333 listening port=8000 storage=sqlite
+2026-11-15 13:45:59,402 http 172.17.0.1 "GET / HTTP/1.1" 200 -
+2026-11-15 13:45:59,509 http 172.17.0.1 "POST /increment HTTP/1.1" 200 -
+2026-11-15 13:45:59,532 http 172.17.0.1 "GET /readyz HTTP/1.1" 200 -
