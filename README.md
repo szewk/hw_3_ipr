@@ -1,3 +1,7 @@
 ## Шаблон для третьего ДЗ по ИПР
 
-Условие дз доступно по [ссылке](https://github.com/Nikfilk2030/missing_semester_hse_cs/blob/main/2026/amcs/year_1/hw_3/README.md)
+- `grade4.log` --- логи для задания на 4.
+- `grade4_jsons.txt` --- выводы запросов ввиде json для задания на 4.
+- `grade6.log` --- логи для задания на 6.
+- `grade6_jsons.txt` --- выводы запросов ввиде json для задания на 6.
+
